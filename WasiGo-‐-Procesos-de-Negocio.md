@@ -107,7 +107,7 @@ Todos los usuarios son pasajeros, se envía una solicitud para ser conductor (la
 - Al llegar la hora, se entrega la clave OTP y se realiza el pago de ser el caso, posteriormente se inicia el viaje.
 - Al llegar al destino, se puede calificar al conductor.
 
-# 10. **Gestión de incidentes**
+## 10. **Gestión de incidentes**
 - Se puede reportar a los usuarios de la ruta dando un motivo y seleccionando 1 o más usuarios.
 - Personal de soporte revisa el ticket y banea a los usuarios por determinado tiempo.
 
