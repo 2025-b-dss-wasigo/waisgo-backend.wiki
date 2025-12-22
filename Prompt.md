@@ -1,6 +1,6 @@
 # Copilot
 
-`@workspace
+```@workspace
 Analiza toda la estructura del proyecto NestJS.
 Resume:
 1. Módulos existentes
@@ -9,4 +9,4 @@ Resume:
 4. Entidades principales
 5. Qué está completo y qué falta
 No generes código todavía.
-`
+```
