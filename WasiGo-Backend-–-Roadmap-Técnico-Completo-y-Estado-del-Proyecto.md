@@ -82,13 +82,13 @@ Implementar el sistema de correos para habilitar verificación, OTP y notificaci
 Solo envío de correos, sin validaciones de negocio.
 
 ### Checklist
-- [ ] Crear MailModule
-- [ ] Crear MailService
-- [ ] Configurar SMTP por variables de entorno
-- [ ] Implementar función genérica `sendMail()`
-- [ ] Template correo de verificación
-- [ ] Template correo de notificación genérica
-- [ ] Manejo de errores de envío
+- [Check] Crear MailModule
+- [Check] Crear MailService
+- [Check] Configurar SMTP por variables de entorno
+- [Check] Implementar función genérica `sendMail()`
+- [Check] Template correo de verificación
+- [Check] Template correo de notificación genérica
+- [Check] Manejo de errores de envío
 
 ### Reglas RN
 RN-005, RN-008, RN-014, RN-015, RN-022, RN-037
