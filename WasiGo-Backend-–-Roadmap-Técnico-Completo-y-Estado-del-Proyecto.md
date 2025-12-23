@@ -107,13 +107,13 @@ Completar el onboarding del usuario.
 Verificación de correo y cambio de rol.
 
 ### Checklist
-- [ ] Crear OtpModule
-- [ ] Generar OTP (15 minutos)
-- [ ] Límite de reenvíos
-- [ ] Validar OTP
-- [ ] Cambio de rol USER → PASAJERO
+- [Chek] Crear OtpModule
+- [Check] Generar OTP (15 minutos)
+- [Check] Límite de reenvíos
+- [Check] Validar OTP
+- [Chek] Cambio de rol USER → PASAJERO
 - [ ] Eliminación de cuentas no verificadas (3 días)
-- [ ] Envío de OTP por MailModule
+- [Check] Envío de OTP por MailModule
 
 ### Reglas RN
 RN-003, RN-005, RN-006, RN-023, RN-024
