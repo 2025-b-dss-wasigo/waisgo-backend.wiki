@@ -62,4 +62,5 @@ Restricciones:
 - No rediseñar la arquitectura.
 - Describir únicamente el estado ACTUAL del proyecto según el código.
 
+OJO NO PONGAS NADA DE IMPLEMENTAR AUN, soolo oel contexto actual y no pongas lineas de codigo, por favor
 ```
