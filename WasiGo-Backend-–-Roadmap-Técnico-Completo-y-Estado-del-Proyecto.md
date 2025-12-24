@@ -20,6 +20,10 @@ Este documento consolida en un solo lugar:
 
 ## Resumen del Estado Actual
 
+### Redis:
+
+Redis se encuentra integrado de forma limitada para OTP; su uso como cache y throttling se realizará en FASE 10.
+
 ### Modulos:
 
 DriversModule, RoutesModule, BookingsModule y PaymentsModule existen como estructura base y serán implementados progresivamente según el roadmap.
