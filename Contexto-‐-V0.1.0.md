@@ -31,12 +31,12 @@ Este documento describe:
   → RN-031
 - [x] Guards globales (`JweAuthGuard`, `RolesGuard`)
 - [x] Decoradores `@Public()` y `@Roles()`
-
+- [x] Verificación de correo electrónico  
+  → RN-005, RN-006
 ---
 
 ### ⬜ Pendiente
-- [ ] Verificación de correo electrónico  
-  → RN-005, RN-006
+
 - [ ] Eliminación automática de cuentas no verificadas (3 días)  
   → RN-003
 - [ ] Recuperación de contraseña por correo  
@@ -52,20 +52,21 @@ Este documento describe:
 ### ✅ Implementado
 - [x] Campo `estadoVerificacion` en usuario
 - [x] Roles `USER`, `PASAJERO`, `CONDUCTOR`, `ADMIN`
+- [x] Generación de OTP para verificación  
+  → RN-005, RN-023
+- [x] Expiración de OTP (15 minutos)  
+  → RN-005
+- [x] Límite de reenvíos de OTP  
+  → RN-005
+- [x] Validación de OTP  
+  → RN-024
+- [x] Cambio automático de rol `USER → PASAJERO`  
+  → RN-006
 
 ---
 
 ### ⬜ Pendiente
-- [ ] Generación de OTP para verificación  
-  → RN-005, RN-023
-- [ ] Expiración de OTP (15 minutos)  
-  → RN-005
-- [ ] Límite de reenvíos de OTP  
-  → RN-005
-- [ ] Validación de OTP  
-  → RN-024
-- [ ] Cambio automático de rol `USER → PASAJERO`  
-  → RN-006
+
 - [ ] OTP para inicio de viaje  
   → RN-024
 - [ ] Manejo de "No show" con OTP  
@@ -77,14 +78,14 @@ Este documento describe:
 
 ### ✅ Implementado
 - [x] Dependencia `nodemailer` instalada
+- [x] Implementación de `MailModule`  
+  → RN-037
+- [x] Email de verificación de cuenta  
+  → RN-005
 
 ---
 
 ### ⬜ Pendiente
-- [ ] Implementación de `MailModule`  
-  → RN-037
-- [ ] Email de verificación de cuenta  
-  → RN-005
 - [ ] Email de aprobación/rechazo de conductor  
   → RN-008
 - [ ] Email por cancelaciones de viaje  
