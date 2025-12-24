@@ -64,14 +64,14 @@ Asegurar que el core técnico ya implementado quede estable y documentado antes 
 No se agregan funcionalidades nuevas.
 
 ### Checklist
-- [ ] Congelar AuthModule
-- [ ] Congelar UsersModule
-- [ ] Congelar AuditModule
-- [ ] Revisar variables de entorno (.env)
-- [ ] Eliminar secretos hardcodeados
-- [ ] Documentar endpoints existentes (registro, login)
-- [ ] Documentar guards y roles
-- [ ] Documentar estado real de Redis (no integrado)
+- [Check] Congelar AuthModule
+- [Check] Congelar UsersModule
+- [Check] Congelar AuditModule
+- [Check] Revisar variables de entorno (.env)
+- [Check] Eliminar secretos hardcodeados
+- [Check] Documentar endpoints existentes (registro, login)
+- [Check] Documentar guards y roles
+- [Check] Documentar estado real de Redis (no integrado)
 - [ ] Mantener `synchronize: true` solo en desarrollo
 
 ### Reglas RN
@@ -121,12 +121,12 @@ Completar el onboarding del usuario.
 Verificación de correo y cambio de rol.
 
 ### Checklist
-- [Chek] Crear OtpModule
+- [Check] Crear OtpModule
 - [Check] Generar OTP (15 minutos)
 - [Check] Límite de reenvíos
 - [Check] Validar OTP
-- [Chek] Cambio de rol USER → PASAJERO
-- [ ] Eliminación de cuentas no verificadas (3 días)
+- [Check] Cambio de rol USER → PASAJERO
+- [Check] Eliminación de cuentas no verificadas (3 días)
 - [Check] Envío de OTP por MailModule
 
 ### Reglas RN
@@ -146,11 +146,11 @@ Cerrar el ciclo básico de gestión de cuenta.
 Perfil, contraseña y sesión.
 
 ### Checklist
-- [ ] Editar perfil
-- [ ] Cambio de contraseña autenticado
-- [ ] Recuperación de contraseña por correo
-- [ ] Logout (revocación de token)
-- [ ] Invalidación por `jti`
+- [Check] Editar perfil
+- [Check] Cambio de contraseña autenticado
+- [Check] Recuperación de contraseña por correo
+- [Check] Logout (revocación de token)
+- [Check] Invalidación por `jti`
 
 ### Reglas RN
 RN-032, RN-034
