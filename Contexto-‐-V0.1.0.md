@@ -33,17 +33,17 @@ Este documento describe:
 - [x] Decoradores `@Public()` y `@Roles()`
 - [x] Verificación de correo electrónico  
   → RN-005, RN-006
+- [x] Eliminación automática de cuentas no verificadas (3 días)  
+  → RN-003
+- [x] Recuperación de contraseña por correo  
+  → RN-034
+- [x] Logout con invalidación de token
+- [x] Rate limiting (nestjs/throttler)
 ---
 
 ### ⬜ Pendiente
 
-- [ ] Eliminación automática de cuentas no verificadas (3 días)  
-  → RN-003
-- [ ] Recuperación de contraseña por correo  
-  → RN-034
-- [ ] Logout con invalidación de token
 - [ ] Refresh tokens
-- [ ] Rate limiting (nestjs/throttler)
 
 ---
 
