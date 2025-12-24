@@ -103,4 +103,4 @@ NO incluyas:
 - ❌ Funcionalidades faltantes
 - ❌ Recomendaciones
 
-SOLO documenta lo que EXISTE y ESTÁ IMPLEMENTADO actualmente.
+SOLO documenta lo que EXISTE y ESTÁ IMPLEMENTADO actualmente.. no mandes codigo que pueda generar ruido, solo lo necesario para el contexto
