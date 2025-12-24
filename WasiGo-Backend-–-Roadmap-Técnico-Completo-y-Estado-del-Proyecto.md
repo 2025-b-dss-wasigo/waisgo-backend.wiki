@@ -20,6 +20,10 @@ Este documento consolida en un solo lugar:
 
 ## Resumen del Estado Actual
 
+### Modulos:
+
+DriversModule, RoutesModule, BookingsModule y PaymentsModule existen como estructura base y serán implementados progresivamente según el roadmap.
+
 ### Core técnico implementado
 - Autenticación (JWE, brute-force, guards)
 - Usuarios y roles
@@ -38,7 +42,8 @@ Este documento consolida en un solo lugar:
 - Administración
 - Calificaciones
 
-Redis **NO está integrado**, solo disponible como dependencia.
+Redis está integrado únicamente para OTP y control temporal (expiración y reintentos).
+No se utiliza aún como cache general ni para rate limiting.
 
 ---
 
@@ -99,6 +104,11 @@ Sistema de correos funcional.
 ---
 
 ## FASE 2 – OTP y Verificación de Cuenta
+
+### Contexto actual
+
+OtpModule es un módulo técnico reutilizable.
+VerificationModule orquesta el flujo de negocio de verificación.
 
 ### Objetivo
 Completar el onboarding del usuario.
