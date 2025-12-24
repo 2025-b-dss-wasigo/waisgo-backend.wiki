@@ -1,6 +1,7 @@
 # Copilot
 
-```@workspace Actúa como Analista Técnico y Desarrollador Senior del proyecto WasiGo Backend (NestJS).
+```
+@workspace Actúa como Analista Técnico y Desarrollador Senior del proyecto WasiGo Backend (NestJS).
 
 Objetivo:
 Necesito extraer el estado ACTUAL del proyecto (AS-IS) de forma que:
