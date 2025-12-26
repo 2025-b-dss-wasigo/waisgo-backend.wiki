@@ -51,7 +51,7 @@ Levantar una infraestructura cloud-native **soberana, escalable y optimizada en 
 
 ---
 
-## Gestión, Red y Despliegue (GitOps)
+## Gestión, Red y Despliegue (GitOps & Operación)
 * **ArgoCD:** Orquestador de despliegue continuo basado en GitOps.
 * **Nginx Ingress Controller:** Gestión de tráfico entrante y balanceo de carga.
 * **Cert-Manager:** Automatización de certificados SSL (HTTPS) con Let’s Encrypt.
@@ -61,6 +61,9 @@ Levantar una infraestructura cloud-native **soberana, escalable y optimizada en 
 * **RBAC & ServiceAccounts:**
   * Control de acceso por namespaces.
   * Principio de menor privilegio.
+* **Ansible:**
+  * Automatización post-provisión del clúster (bootstrap).
+  * Tareas operativas day-2 (backups, validaciones, restores).
 
 ---
 
