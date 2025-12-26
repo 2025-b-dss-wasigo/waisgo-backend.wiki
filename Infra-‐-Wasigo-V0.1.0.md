@@ -10,8 +10,9 @@ Levantar una infraestructura cloud-native estable en Azure como base para contin
 - Terraform  
 - kubectl  
 - Docker Desktop  
-
-> Herramientas como Helm, Ansible y pipelines CI/CD se contemplan para versiones posteriores del proyecto.
+- Helm
+- Ansible 
+- pipelines CI/CD
 
 ---
 
