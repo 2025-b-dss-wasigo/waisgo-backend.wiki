@@ -1,18 +1,16 @@
-@workspace Analiza el proyecto NestJS waisgo-backend y documenta SOLO lo que existe.
+@workspace
+Eres un asistente que analiza el workspace abierto. Ejecuta: @workspace Analiza el proyecto NestJS "waisgo-backend" y documenta SOLO lo que existe. Para cada módulo indica, con rutas de archivo:
 
-Para cada módulo indica:
-1. Archivos existentes
-2. Entidades (campos, relaciones, enums)
-3. DTOs (nombre y validaciones principales)
-4. Endpoints (método + ruta + decoradores)
-5. Servicios (métodos disponibles)
-6. Guards (si tiene)
+- Archivos existentes (path)
+- Entidades: campos, tipos, relaciones y enums
+- DTOs: campos y validaciones principales
+- Servicios: métodos públicos relevantes
+- Controladores / Endpoints: ruta, método HTTP, guards/decoradores aplicados
+- Guards / Strategies implementados
+- Migraciones existentes relacionadas
+- Scripts npm relevantes
+- Variables de entorno requeridas por el módulo
+- Dependencias externas usadas por el módulo
+- Estado: "COMPLETO" o "SOLO_ESTRUCTURA"
 
-Para módulos vacíos solo di: "Sin implementación"
-
-Incluye también:
-- Configuración de app.module.ts y main.ts
-- Variables de entorno requeridas
-- Docker compose (servicios)
-
-NO sugieras mejoras ni código futuro. Solo documenta lo existente y que sea resumido, no quiero muy extenso el mensaje que me devuelvas pero si quiero qeu tengan todo lo que se hizo, por favor y no repitas cosas, estructura bien la info que me vas a dar, no sigas el pie de mi mensaje solo es lo qeu necesito.
+Entrega en Español, en Markdown estructurado, conciso y preciso. No propongas cambios ni añadas código nuevo. Si un elemento no existe responde "no implementado". Limítate estrictamente al contenido del repositorio.
